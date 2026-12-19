@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toelatingsexamen Video Browser</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <h1>Video Browser</h1>
+      <p class="subtitle">Kies een vak en daarna een label om de bijhorende video's te bekijken.</p>
+    </header>
+
+    <section class="panel">
+      <h2>1. Kies een vak</h2>
+      <div id="subject-radios" class="radio-group" role="radiogroup" aria-label="Vakken">
+        <label class="radio-pill">
+          <input type="radio" name="subject" value="biologie" />
+          <span>Biologie</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="subject" value="chemie" />
+          <span>Chemie</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="subject" value="fysica" />
+          <span>Fysica</span>
+        </label>
+        <label class="radio-pill">
+          <input type="radio" name="subject" value="wiskunde" />
+          <span>Wiskunde</span>
+        </label>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <section class="panel" id="labels-panel" hidden>
+      <h2>2. Kies een label</h2>
+      <div id="label-radios" class="label-list" role="radiogroup" aria-label="Labels"></div>
+    </section>
+
+    <section class="panel" id="results-panel" hidden>
+      <div class="results-header">
+        <h2 id="results-title">Resultaten</h2>
+        <span id="results-count" class="badge"></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Jaar</th>
+              <th>Examen</th>
+              <th>Vraag</th>
+              <th>Details</th>
+              <th>URL</th>
+            </tr>
+          </thead>
+          <tbody id="results-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
