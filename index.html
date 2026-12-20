@@ -10,7 +10,7 @@
   <main class="container">
     <header class="page-header">
       <h1>Video Browser</h1>
-      <p class="subtitle">Kies een vak en daarna een label om de bijhorende video's te bekijken.</p>
+      <p class="subtitle">Kies een vak en daarna een label of zoekwoord om de bijhorende video's te bekijken.</p>
     </header>
 
     <section class="panel">
@@ -36,8 +36,27 @@
       <p id="status" class="status" role="status"></p>
     </section>
 
+    <section class="panel" id="search-panel" hidden>
+      <h2>2. Zoek op woord (labels en details)</h2>
+      <p class="hint">
+        Dit is een eenvoudige zoekfunctie die alleen zoekt in de woorden die in de labels en details van dit vak voorkomen.
+      </p>
+      <div class="search-row">
+        <input
+          type="search"
+          id="word-search"
+          class="search-input"
+          placeholder="Typ om een woord te zoeken..."
+          autocomplete="off"
+          aria-label="Zoek op woord"
+        />
+        <button type="button" id="clear-search" class="clear-btn" hidden>Wissen</button>
+      </div>
+      <div id="word-suggestions" class="word-list" role="list" aria-label="Gevonden woorden"></div>
+    </section>
+
     <section class="panel" id="labels-panel" hidden>
-      <h2>2. Kies een label</h2>
+      <h2>3. Of kies een label</h2>
       <div id="label-radios" class="label-list" role="radiogroup" aria-label="Labels"></div>
     </section>
 
@@ -62,6 +81,15 @@
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <nav class="footer-links" aria-label="Links">
+      <a href="https://www.deningenieur.be/" target="_blank" rel="noopener">deningenieur.be</a>
+      <a href="https://www.deningenieur.be/cursussen" target="_blank" rel="noopener">Cursussen</a>
+      <a href="https://github.com/DenIngenieur/Toelatingsproef-arts-tandarts-dierenarts" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://justtheengineer.eu" target="_blank" rel="noopener">justtheengineer.eu</a>
+    </nav>
+  </footer>
 
   <script src="app.js" defer></script>
 </body>
